@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Sılanur Dişli - Özgeçmiş</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Sılanur Dişli</h1>
+    <p>Bilgisayar Mühendisliği Öğrencisi | Karabük / Türkiye | 22 Yaş</p>
+  </header>
+
+  <section id="about">
+    <h2>Hakkımda</h2>
+    <p>Karabük Üniversitesi Bilgisayar Mühendisliği (İngilizce) 2. sınıf öğrencisiyim. Eğitim hayatım boyunca disiplinli, sorumluluk sahibi ve hedef odaklı bir öğrenci oldum. Lise eğitimimi okul birincisi olarak tamamladım. İnsan ilişkileri güçlü, ekip çalışmasına uyum sağlayabilen ve liderlik becerileri gelişmiş biriyim.</p>
+    <p>Şu anda Karabük Üniversitesi’nin en büyük öğrenci kulüplerinden biri olan Genç Girişimciler Kulübü’nde başkan yardımcılığı görevini yürütüyorum. Bu görev sayesinde ekip yönetimi, organizasyon ve karar verme konularında önemli deneyimler kazandım.</p>
+    <p>Yaz dönemlerinde Ankara Esenboğa Havalimanı’nda çalışarak yabancı yolculara SIM kart satışı yapıyorum. Bu iş sayesinde iletişim becerilerimi geliştirme ve yabancı dil pratiği yapma fırsatı buldum.</p>
+    <p>Kariyer hedefim, ileride çalışmak istediğim şirkette staj süreçlerimi tamamlayarak meslek hayatıma güçlü bir başlangıç yapmaktır.</p>
+  </section>
+
+  <section id="education">
+    <h2>Eğitim Bilgileri</h2>
+    <p>Karabük Üniversitesi – Bilgisayar Mühendisliği (İngilizce), 2. Sınıf</p>
+    <p>İlkokul, ortaokul ve lise eğitimimi Ankara’da tamamladım. Liseyi okul birincisi olarak bitirdim.</p>
+  </section>
+
+  <section id="experience">
+    <h2>İş Deneyimi</h2>
+    <p><strong>Ankara Esenboğa Havalimanı</strong> – SIM Kart Satış Danışmanı (Dönemsel)</p>
+    <ul>
+      <li>Yabancı yolculara SIM kart satışı gerçekleştirdim.</li>
+      <li>Müşteri iletişimi ve satış konusunda deneyim kazandım.</li>
+      <li>İngilizce iletişim becerilerimi aktif olarak kullandım.</li>
+    </ul>
+  </section>
+
+  <section id="activities">
+    <h2>Kulüp ve Sosyal Faaliyetler</h2>
+    <p><strong>Genç Girişimciler Kulübü</strong> – Başkan Yardımcısı</p>
+    <ul>
+      <li>Ekip yönetimi ve organizasyon süreçlerinde aktif rol aldım.</li>
+      <li>Etkinlik planlama ve karar alma süreçlerine katkı sağladım.</li>
+      <li>Takım çalışması ve liderlik becerilerimi geliştirdim.</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Yetenekler</h2>
+    <ul>
+      <li>Takım çalışmasına uyum</li>
+      <li>İletişim becerileri</li>
+      <li>Problem çözme</li>
+      <li>Liderlik ve organizasyon</li>
+      <li>Karar verme becerisi</li>
+      <li>Müşteri ilişkileri</li>
+    </ul>
+  </section>
+
+  <section id="languages">
+    <h2>Yabancı Dil</h2>
+    <p>İngilizce — B1+ Seviye</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Sılanur Dişli</p>
+  </footer>
+</body>
+</html>
